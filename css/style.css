@@ -1,0 +1,381 @@
+/* ============================================
+   BLOG ACADÊMICO - ÍTALO SILVA DOS SANTOS
+   Estilos Globais
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-primaria: #1a365d;
+    --cor-secundaria: #2c5282;
+    --cor-destaque: #3182ce;
+    --cor-texto: #2d3748;
+    --cor-texto-claro: #718096;
+    --cor-fundo: #f7fafc;
+    --cor-branco: #ffffff;
+    --cor-borda: #e2e8f0;
+    --sombra: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --sombra-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.8;
+}
+
+/* ============================================
+   NAVEGAÇÃO
+   ============================================ */
+
+nav {
+    background-color: var(--cor-primaria);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--sombra);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav a {
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--cor-destaque);
+}
+
+/* ============================================
+   CONTAINER PRINCIPAL
+   ============================================ */
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.container-wide {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* ============================================
+   CABEÇALHOS
+   ============================================ */
+
+h1 {
+    font-size: 2.5rem;
+    color: var(--cor-primaria);
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid var(--cor-destaque);
+    padding-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: var(--cor-secundaria);
+    margin: 2rem 0 1rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: var(--cor-primaria);
+    margin: 1.5rem 0 0.75rem;
+}
+
+/* ============================================
+   SEÇÕES
+   ============================================ */
+
+section {
+    background-color: var(--cor-branco);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--sombra);
+}
+
+/* ============================================
+   HERO / BOAS-VINDAS
+   ============================================ */
+
+.hero {
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+    color: var(--cor-branco);
+    padding: 4rem 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    color: var(--cor-branco);
+    border-bottom: none;
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+.hero .subtitulo {
+    font-style: italic;
+    margin-top: 1rem;
+    opacity: 0.85;
+}
+
+/* ============================================
+   CARDS DE PESQUISA
+   ============================================ */
+
+.lista-pesquisas {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.card-pesquisa {
+    background-color: var(--cor-branco);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid var(--cor-destaque);
+}
+
+.card-pesquisa:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-hover);
+}
+
+.card-pesquisa h3 {
+    margin-top: 0;
+}
+
+.card-pesquisa h3 a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+}
+
+.card-pesquisa h3 a:hover {
+    color: var(--cor-destaque);
+}
+
+.card-pesquisa .meta {
+    font-size: 0.9rem;
+    color: var(--cor-texto-claro);
+    margin-bottom: 0.75rem;
+}
+
+.card-pesquisa .resumo {
+    color: var(--cor-texto);
+}
+
+.tag {
+    display: inline-block;
+    background-color: var(--cor-fundo);
+    color: var(--cor-secundaria);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-right: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+/* ============================================
+   PERFIL
+   ============================================ */
+
+.perfil-header {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.perfil-foto {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--cor-destaque);
+    box-shadow: var(--sombra);
+}
+
+.perfil-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.perfil-info h1 {
+    margin-bottom: 0.5rem;
+}
+
+.perfil-info .titulo {
+    color: var(--cor-destaque);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+/* ============================================
+   TIMELINE
+   ============================================ */
+
+.timeline {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: var(--cor-destaque);
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 2rem;
+    padding-left: 1.5rem;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -2rem;
+    top: 0.5rem;
+    width: 15px;
+    height: 15px;
+    background-color: var(--cor-destaque);
+    border-radius: 50%;
+    border: 3px solid var(--cor-branco);
+    box-shadow: var(--sombra);
+}
+
+.timeline-item .ano {
+    font-weight: bold;
+    color: var(--cor-destaque);
+    font-size: 1.1rem;
+}
+
+.timeline-item h3 {
+    margin: 0.25rem 0;
+}
+
+.timeline-item p {
+    color: var(--cor-texto-claro);
+    margin: 0;
+}
+
+/* ============================================
+   ARTIGO / PESQUISA INDIVIDUAL
+   ============================================ */
+
+.artigo-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--cor-borda);
+}
+
+.artigo-header h1 {
+    border-bottom: none;
+}
+
+.artigo-meta {
+    color: var(--cor-texto-claro);
+    font-size: 1rem;
+}
+
+.artigo-conteudo {
+    text-align: justify;
+}
+
+.artigo-conteudo p {
+    margin-bottom: 1.5rem;
+}
+
+.artigo-conteudo blockquote {
+    border-left: 4px solid var(--cor-destaque);
+    padding-left: 1.5rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+    color: var(--cor-texto-claro);
+}
+
+/* ============================================
+   RODAPÉ
+   ============================================ */
+
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+footer a {
+    color: var(--cor-branco);
+}
+
+/* ============================================
+   RESPONSIVIDADE
+   ============================================ */
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .perfil-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .perfil-info {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+}

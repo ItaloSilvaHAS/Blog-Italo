@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <title>Pesquisas | Ítalo Silva dos Santos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVEGAÇÃO PRINCIPAL -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+            <li><a href="pesquisas.html">Pesquisas</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        <h1>Minhas Pesquisas</h1>
+        <p>
+            Aqui você encontra todos os artigos e pesquisas que venho desenvolvendo. 
+            Cada trabalho representa um passo na minha jornada acadêmica rumo ao mestrado e doutorado.
+        </p>
+
+        <!-- ============================================
+             COMO ADICIONAR NOVAS PESQUISAS NESTA LISTA:
+             
+             1. Primeiro, crie o arquivo da pesquisa na pasta "pesquisas/"
+                (veja as instruções no arquivo pesquisas/_template.html)
+             
+             2. Depois, copie o bloco abaixo e cole dentro da div "lista-pesquisas":
+             
+             <article class="card-pesquisa">
+                 <h3><a href="pesquisas/nome-do-arquivo.html">Título da Pesquisa</a></h3>
+                 <p class="meta">Data de Publicação | Área de Estudo</p>
+                 <p class="resumo">
+                     Breve resumo da pesquisa em 2-3 linhas...
+                 </p>
+                 <p>
+                     <span class="tag">Tag 1</span>
+                     <span class="tag">Tag 2</span>
+                 </p>
+             </article>
+             
+             3. Mantenha as pesquisas mais recentes no topo da lista
+             ============================================ -->
+
+        <div class="lista-pesquisas">
+            <!-- PESQUISA EXEMPLO 1 -->
+            <article class="card-pesquisa">
+                <h3><a href="pesquisas/impacto-ia-educacao.html">O Impacto da Inteligência Artificial na Educação Básica</a></h3>
+                <p class="meta">Dezembro 2024 | Tecnologia e Educação</p>
+                <p class="resumo">
+                    Uma análise exploratória sobre como ferramentas de IA estão sendo integradas 
+                    no ambiente escolar e seus potenciais efeitos no desenvolvimento cognitivo dos estudantes.
+                </p>
+                <p>
+                    <span class="tag">Inteligência Artificial</span>
+                    <span class="tag">Educação</span>
+                    <span class="tag">Tecnologia</span>
+                </p>
+            </article>
+
+            <!-- ============================================
+                 ADICIONE NOVAS PESQUISAS AQUI (ACIMA DESTA LINHA)
+                 Copie o modelo de card acima e modifique os dados
+                 ============================================ -->
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2024 Ítalo Silva dos Santos | Todos os direitos reservados</p>
+        <p>
+            <a href="https://github.com/ItaloSilvaHAS" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
