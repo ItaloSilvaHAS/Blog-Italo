@@ -3,6 +3,10 @@
    JavaScript Principal
    ============================================ */
 
+   /* ============================================
+   MANIPULAÇÃO DA NAVEGAÇÃO
+   ============================================ */
+
 document.addEventListener('DOMContentLoaded', function() {
     // Marca o link ativo na navegação
     marcarLinkAtivo();
